@@ -12,7 +12,7 @@ This then gives the list of just the names of everything that you can save.
 
 ### Run
 
-  - Clone the repository: `git clone https://github.com/nobodyme/reddit-fetch.git` or download
+  - Clone the repository: `git clone https://github.com/thatnaveenguy/reddit-fetch.git` or download
   - cd into the directory: `cd reddit-fetch`
   - pip3 install -r requirements.txt
   - Run the script with: `python3 fetch_comments.py -l *your-post-link* -loc *directory path(optional, defaults to current one)*`</br>
@@ -24,11 +24,11 @@ This then gives the list of just the names of everything that you can save.
 ## grab-pictures
 
 A python program to fetch the pictures of a given subreddit, wrote it when I was looking for some wallpapers to download. It grabs the pictures and puts them in a folder under the name of the supplied subreddit.
-You can find the [article which explains the process to beginners](https://nobodyme.github.io/blog/fetch-images-from-reddit/).
+You can find the [article which explains the process to beginners](https://thecuriousengineer.dev/fetch-images-from-reddit/).
 
 ### Run
 
-  - Clone the repository: `git clone https://github.com/nobodyme/reddit-fetch.git` or download
+  - Clone the repository: `git clone https://github.com/thatnaveenguy/reddit-fetch.git` or download
   - cd into the directory: `cd reddit-fetch`
   - pip3 install -r requirements.txt
   - Run the script with: `python3 grab_pictures.py -s *name-of-the-subreddits* -n *number-of-photos(optional, defaults to 10)* -t *top posts of [day, week, month, year, all](optional)* -loc *directory-path(optional, defauts to current one)* -f *texts-to-use-to-filter-image-title(optional)*`</br>
